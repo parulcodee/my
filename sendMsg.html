@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(235, 232, 232);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px;
+            width: 500px;
+
+        }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        #recipients-section {
+            background-color: #e21212;
+            display: flex;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+
+        }
+
+       #recipients-section {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 0;
+       }  
+
+       #options-section {
+        margin-top: 10px;
+        font-size: 14px;
+       }
+
+       #button {
+        margin-top: 15px;
+        display: flex;
+        gap: 10px;
+    
+       }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="heading">
+            <h2>Send Message</h2>
+        </div>
+        <div id="sub-section">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Dialog Box - Screens">
+        </div>
+        <div id="msg-section">
+            <label for="message">Message</label>
+            <textarea id="message" rows="10" placeholder="Type your Message here..."></textarea>
+        </div>
+        <div id="recipients-section">
+            <p>Recipients</p>
+            <p>Select all - none</p>
+            <div id="recipient">
+                <input type="checkbox">
+                <span>mohitdubey@gmail.com</span>
+            </div>
+
+        </div>
+        <div id="options-section">
+            <label><input type="checkbox">Send a copy to myself</label><br>
+            <label><input type="checkbox">Paste the item itself into the email</label>
+        </div>
+        <div id="button">
+            <button>Send</button>
+            <button>Cancel</button>
+        </div>
+    </div>
+</body>
+</html>
